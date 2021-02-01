@@ -1,6 +1,6 @@
 # Wiki Home Page: Student Name ID: 21807459
 ## Course: BSc Data Science
-## CO453 Lesson : Friday 13:00 Nick
+## CO453 Lesson : Friday 11:30 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/andreicruceru95/CO453-C-Apps/wiki/App01:-Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/andreicruceru95/CO453-C-Apps/wiki/App02:-BMI-Calculator)   

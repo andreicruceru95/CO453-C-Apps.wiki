@@ -7,15 +7,26 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Pregnant women.
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
-## Features
-1. Output a heading and a introduction explaining the application
-1. Allow the use a choice of imperial (weight in stones and pounds, height in feet and inches) or metric units (weight in Kg, and height in metres)
-2. Prompts the use to enter their weight and height.
-3. Calculates and displays their BMI value.
+## Features and ## Testing 
+### 1. Output a heading and a introduction explaining the application
+### 2. Allow the use a choice of imperial (weight in stones and pounds, height in feet and inches) or metric units (weight in Kg, and height in metres)
+### 3. Prompts the use to enter their weight and height.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/BMI-1.JPG)
+
+
+### 3. Calculates and displays their BMI value.
     * BMI = (weight in kg) / (height in metres)<sup>2</sup>
     * BMI = (weight in pounds) x 703 / (height in inches)<sup>2</sup>
-4. Outputs the WHO (World Health Organisation) weight status as illustrated below
-5. Displays a message explaining to BAME groups their extra risks.
+### 4. Outputs the WHO (World Health Organisation) weight status as illustrated below
+### 5. Displays a message explaining to BAME groups their extra risks.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/Bmi-2.JPG)
+
+
+### 6. Extra: Display a BMI chart and highlight the user's BMI on the screen.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/Bmi-3.JPG)
 
 | WHO Weight Status | BMI kg/m<sup>2</sup> |
 | ----- | ------- |
@@ -25,18 +36,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class I | 30.0 - 34.9 |
 | Obese Class II | 35.0 - 39.9 |
 | Obese Class III | >= 40.0 |
+
+## Web Interface
+
 ## Design
 ### UML Activity Diagram
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02_ActivityDiagram.jpg)
+![Activity Diagram](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/App02-Activity.JPG)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
-## Testing
-### Example Screen Shot (24 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish
-1. Starting the Application
-2. Inputting values
-3. Outputting results
-4. Displaying a message to BAME groups*
+![Class Diagram](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/App02-Class.jpg)
+
+
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)

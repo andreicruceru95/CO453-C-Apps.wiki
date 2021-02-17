@@ -3,30 +3,39 @@
 The first version of this application will allow a tutor to enter a single mark of each of a list of students and it will convert that mark into a grade.  The application will then be able to calculate simple statistics and also calculate and display a student grade profile.
 ### Features(with images from testing)
 1. Output and display an application heading
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/First.JPG)
 
 2. Add new students
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Add-student.JPG)
 
 3. Validate students name
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Add-student-validation-name.JPG)
 
 4. Validate students ID
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Add-student-validation.JPG)
 
 5. Award Marks
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Award-mark.JPG)
 
 6. Validate Marks input
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Award-marks-validation.JPG)
 
 6. Validate Marks input range
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Award-marks-validation-range.JPG)
 
 7. Display a list of the students together with their mark and their grade
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/StudentList.JPG)
 
 8. Calculate and display the mean mark, the minimum mark and the maximum mark
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/statistics.JPG)
 
 4. Calculate and display a grade profile (the percentage of students obtaining each grade)

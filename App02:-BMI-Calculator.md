@@ -7,7 +7,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Pregnant women.
 3. Muscle Builders
 4. BAME: Black, Asian and other minority ethnic groups.
-## Features and ## Testing 
+## Features (with images from tests)
 ### 1. Output a heading and a introduction explaining the application
 ### 2. Allow the use a choice of imperial (weight in stones and pounds, height in feet and inches) or metric units (weight in Kg, and height in metres)
 ### 3. Prompts the use to enter their weight and height.

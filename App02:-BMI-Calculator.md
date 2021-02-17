@@ -59,9 +59,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
-## Evaluation (20 Marks)
+
 ### Unit testing. Run tests where the weight, height and result were adjusted using imperial or metric values. 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/testing.JPG)
+
+## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Web UI Improvement: Add more information about BMI.
 2. Web UI Improvement: Add links for NHS websites and medical advice.

@@ -38,6 +38,15 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class III | >= 40.0 |
 
 ## Web Interface
+### The application has a web user interface
+### Partial view of the front page asking for metric values
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/Web-1.JPG)
+
+### Partial view of the front page asking for imperial values
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/Web-2.JPG)
+
+### Partial view of a page displaying the result
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/Web-3.JPG)
 
 ## Design
 ### UML Activity Diagram
@@ -45,16 +54,17 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Class Diagram (10 Marks)
 ![Class Diagram](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/App02-Class.jpg)
 
-
-### BMI Chart Used
+### BMI Chart Used as reference
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
+### Unit testing. Run tests where the weight, height and result were adjusted using imperial or metric values. 
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App02/Documentation/testing.JPG)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Web UI Improvement: Add more information about BMI.
+2. Web UI Improvement: Add links for NHS websites and medical advice.
+3. Web UI Improvement: Display the result in a partial view instead of a new page.
+4. Console Improvement: Modify the current chart instead of rendering a new one every time.
+5. Console Improvement: Save and load the chart from file instead of creating a new one every time.

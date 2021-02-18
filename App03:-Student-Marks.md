@@ -65,10 +65,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-delete.JPG)
 
 ### See individual student details
-!Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-details.JPG)
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-details.JPG)
 
 ### Statistics
-![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/chart.JPG)
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/data.JPG)
 
 ## Design
 

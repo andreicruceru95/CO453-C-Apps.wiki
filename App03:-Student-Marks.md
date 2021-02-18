@@ -38,7 +38,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/statistics.JPG)
 
-4. Calculate and display a grade profile (the percentage of students obtaining each grade)
+9. Calculate and display a grade profile (the percentage of students obtaining each grade)
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/grade-profile.JPG)
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
@@ -47,11 +48,15 @@ The first version of this application will allow a tutor to enter a single mark 
 | 50-59 | C | Lower Second Class |
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
+
 ## Design
+
 ### UML: Use Case Diagram (12 Marks)
-*to be inserted by the student*
+![Diagram](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Use%20Case%20Diagram.jpg)
+
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+![Diagram](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Class%20Diagram1.jpg)
+
 ## Testing(36 Marks - See above)
 
 ### Results of Unit Testing (44 Marks)

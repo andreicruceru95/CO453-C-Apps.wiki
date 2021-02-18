@@ -49,6 +49,27 @@ The first version of this application will allow a tutor to enter a single mark 
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
 
+## Web Interface
+### This app is using a web interface
+
+### Control Panel
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/Web-cp.JPG)
+
+### Create new students
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-create.JPG)
+
+### Edit students
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-edit.JPG)
+
+### Delete students
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-delete.JPG)
+
+### See individual student details
+!Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/web-details.JPG)
+
+### Statistics
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App03/documentation/chart.JPG)
+
 ## Design
 
 ### UML: Use Case Diagram (12 Marks)

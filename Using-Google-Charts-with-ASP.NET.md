@@ -12,23 +12,29 @@
 
 <p>What can we notice from the code?</p>
 <p>This script needs to be placed within the header or an external script file and needs to be referenced in the header of your page. The first script will import the online Google Charts library into your project. The second script will load the type of chart and call the 'drawChart' function to be loaded with the page.</p>
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/script.JPG)
 
 <p>The second part is the 'drawChart' function. This assigns the chart values to a variable 'data'. For our pie chart the values are set in ['Name','Value'] pairs. For other chart types this values can represent the X and Y values for a X0Y Graph, or contain more attributes(e.g. colours).</p>
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/function.JPG)
 
 <p>There are also options you can set, such as Title, or Legend.</p>
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/options.JPG)
 
 
 <p>The next part will create an empty google chart and assign it to a location on your page by calling its id.</p>
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/create-chart.JPG)
 
 <p>And last, we are calling the chart to draw our data and options.</p>
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/draw.JPG)
 
 ## Step 3 
 ### Copy the code example for your chosen chart and paste it in your page header so it looks like this: 
+
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/chart-code.JPG)
 
 ## Step 4

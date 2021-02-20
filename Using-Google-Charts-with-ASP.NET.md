@@ -7,10 +7,10 @@
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/chart-container.JPG)
 
 ## Step 2
-### Go on https://developers.google.com/chart and pick a chart from the list they offer. For this example, I picked the following pie-chart.
+### Go on https://developers.google.com/chart and pick a chart from the list they offer. For this example, I have picked the following pie-chart.
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/pick-a-chart.JPG)
 
-<p>What can we notice from the code?</p>
+<p>Look at the code. What can we see?</p>
 <p>This script needs to be placed within the header or an external script file and needs to be referenced in the header of your page. The first script will import the online Google Charts library into your project. The second script will load the type of chart and call the 'drawChart' function to be loaded with the page.</p>
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/script.JPG)
@@ -43,7 +43,7 @@
 <p>In this example, we are using razor syntax to iterate over the Model. The model is an SQL Database passed to the view as a Collection. </p>
 <p>While we iterate this collection of objects, we are counting how many students find themselves in each grade category, and calculate the total number of marks across all students. We then divide the total marks by the number of students in the collection using 'Model.Count()'.</p>
 
-<p>The razor function that counts the students and calculates the average mark is not required to be written as part of the drawChart function and it can be called from anywhere on the page, although it make sense to be placed in the header.</p>
+<p>This can be placed anywhere on the page, although it make sense to be placed in the header.</p>
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/razor.JPG)
 

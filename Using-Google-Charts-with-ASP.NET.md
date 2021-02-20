@@ -15,7 +15,7 @@
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/script.JPG)
 
-<p>The second part is the 'drawChart' function. This assigns the chart values to a variable 'data'. For our pie chart the values are set in ['Name','Value'] pairs. For other chart types this values can represent the X and Y values for a X0Y Graph, or contain more attributes(e.g. colours).</p>
+<p>The second part is the 'drawChart' function. This assigns the chart values to a variable 'data'. For our pie chart the values are set in ['Name','Value'] pairs. For other chart types this data can represent the X and Y values for a X0Y Graph, or contain more attributes(e.g. colours).</p>
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/function.JPG)
 

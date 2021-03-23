@@ -51,6 +51,23 @@
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/modify-draw-chart.JPG)
 
+## Update!!
+
+For a better structure, we will perform all the calculations in the controller. The view will only receive the data that is required, instead of all the data from the database.
+
+In this image you can see the data being calculated inside the controller. 
+The data is added inside a dictionary and passed to the view.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/update_controller.JPG)
+
+In this image you can see how we retrieve the data from the dictionary in our view. 
+The model of this view is now a Dictionary<string, double> and will allow us to retrieve the data by calling the string assigned to it.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/update_view.JPG)
+
+The result will be the same if we calculate the data in the view, but there is a difference!
+Calculating the data in the controller will not expose any sensible information about our model.
+
 ## Result
 
 <p>This is our result!</p>

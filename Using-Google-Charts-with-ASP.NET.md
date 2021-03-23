@@ -37,7 +37,7 @@
 
 ![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/chart/chart-code.JPG)
 
-## Step 4
+## Step 4 - See the updated version bellow!
 
 <p>All we have to do now is to replace the data with our own.</p>
 <p>In this example, we are using razor syntax to iterate over the Model. The model is an SQL Database passed to the view as a Collection. </p>

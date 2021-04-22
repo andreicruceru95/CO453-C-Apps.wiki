@@ -30,11 +30,11 @@ The user can:
 
 ### UML: Use Case Diagram
 
-*to be inserted by the student*
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/Social%20Network%20Diagram.jpg)
 
 ### UML: Class Diagram
 
-*to be inserted by the student*
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/Class%20Diagram2.jpg)
 
 ## Testing
 

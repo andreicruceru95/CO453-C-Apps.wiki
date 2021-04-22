@@ -157,9 +157,9 @@ User Logout.
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Multi user app.
-2. Allow users to communicate with each other by mail system.
-3. Allow user to add other users as friends.
-4. Functional Mail system.
-5. Allow user to create individual accounts.
+1. Multi user System.
+2. Mail System. Allow users to communicate with each other by mail.
+3. Friendship System. Allow user to add other users as friends.
+4. Allow user to create individual accounts.
+5. Local Database. Users data, posts data and comment data are saved on local files.
 

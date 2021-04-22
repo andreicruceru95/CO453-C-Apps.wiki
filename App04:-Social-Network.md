@@ -39,6 +39,87 @@ The user can:
 ## Testing
 
 ### Screen Shots of Each Feature
+
+
+Fail to create a new account.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/failed_new_account.JPG)
+
+
+Fail to log in.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/failled_login.JPG)
+
+
+Success in creating a new account.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/success_new_account.JPG)
+
+
+Success in logging in.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/success_login.JPG)
+
+
+Create an Image Post.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/image_post.JPG)
+
+
+Create a message post.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/message_post.JPG)
+
+
+See all posts.
+
+![Screen Shots](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/all_posts.JPG)
+
+
+User 1 adds a comment.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/comments.JPG)
+
+
+User 2 and 3 add comments to the same post.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/multiple_comments.JPG)
+
+
+Seeing all the posts will show the amount of comments for each post changing.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/post_with_comments.JPG)
+
+
+User 1 sends a friend request.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/friend_request.JPG)
+
+
+User 2 receives a friend request.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/2user_friend_request.JPG)
+
+
+User 2 accepts friend request.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/add_friend.JPG)
+
+
+User 2 sends mail to user 1.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/send_mail.JPG)
+
+
+User 1 receives mail.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/2user_mail.JPG)
+
+
+User Logout.
+
+![Screen Shot](https://github.com/andreicruceru95/CO453-C-Apps/blob/master/ConsoleAppProject/App04/Documentation/logout.JPG)
+
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|

@@ -58,10 +58,17 @@ The user can:
 | 14 | Accept friend request from existing user | valid username | friend added | Both users add each other to friend list. | |
 | 15 | Send mail message to non-existing user | wrong username | Error | Error. User does not exist! | |
 | 16 | Send mail message to existing user | valid username | Message sent| Message sent! Friend received mail. | |
+| 17 | Read mail | blank | Print messages | Print messages on screen. | |
+| 18 | Leave a blank comment | blank | Error | Error. Can not leave blank! | |
+| 19 | Leave a valid comment | valid data | comment saved | Comment saved. | |
+| 20 | Like a post/comment more than once | - | Error | Error. You already liked this post/comment! | |
+| 21 | Like your own post/comment | - | Error | Error. You cannot like your own post/comment. | |
+| 22 | Dislike a post/comment more than once | - | Error | Error. You already disliked this post/comment! | |
+| 23 | Dislike your own post/comment | - | Error | Error. You cannot dislike your own post/comment. | |
+| 24 | Delete own post/comment | blank | post/comment deleted and saved | Data saved. | |
+| 25 | Delete other user's post/comment | blank | Error. | Error. You do not own this post/comment! | |
+| 26 | Display all comments | blank | Print comments | Print comments on screen | |
 
-| 5 | Share an image without adding Reaction or/and Caption | blank | Error | Error. Can not leave blank! | |
-| 5 | Share an image without adding Reaction or/and Caption | blank | Error | Error. Can not leave blank! | |
-| 5 | Share an image without adding Reaction or/and Caption | blank | Error | Error. Can not leave blank! | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

@@ -69,6 +69,12 @@ The user can:
 | 25 | Delete other user's post/comment | blank | Error. | Error. You do not own this post/comment! | |
 | 26 | Display all comments | blank | Print comments | Print comments on screen | |
 
+| 27 | Input invalid comment ID | invalid id | Error | Error. Id does not exist. | |
+| 28 | Input valid comment ID | valid id | Comment retrieved. | Retrieved comment. | |
+| 29 | Input invalid reaction ID | invalid id | Error. | Error. Id does not exist. | |
+| 30 | Input valid reaction ID | valid id | Use Reaction. | Reaction used. | |
+
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

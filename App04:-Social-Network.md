@@ -76,9 +76,9 @@ The user can:
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Multi user app.
+2. Allow users to communicate with each other by mail system.
+3. Allow user to add other users as friends.
+4. Functional Mail system.
+5. Allow user to create individual accounts.
 

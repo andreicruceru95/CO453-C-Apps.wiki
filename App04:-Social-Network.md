@@ -68,7 +68,6 @@ The user can:
 | 24 | Delete own post/comment | blank | post/comment deleted and saved | Data saved. | |
 | 25 | Delete other user's post/comment | blank | Error. | Error. You do not own this post/comment! | |
 | 26 | Display all comments | blank | Print comments | Print comments on screen | |
-
 | 27 | Input invalid comment ID | invalid id | Error | Error. Id does not exist. | |
 | 28 | Input valid comment ID | valid id | Comment retrieved. | Retrieved comment. | |
 | 29 | Input invalid reaction ID | invalid id | Error. | Error. Id does not exist. | |
